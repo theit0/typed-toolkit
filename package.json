@@ -1,13 +1,13 @@
 {
   "name": "@copper.teapot.ferret/typed-toolkit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Utility functions with types that don't lie.",
   "keywords": ["typescript", "utilities", "types"],
   "license": "MIT",
   "author": "Theo Pelegrina",
   "repository": {
     "type": "git",
-    "url": "https://github.com/theit0/typed-toolkit"
+    "url": "git+https://github.com/theit0/typed-toolkit.git"
   },
   "homepage": "https://github.com/theit0/typed-toolkit#readme",
   "type": "module",
