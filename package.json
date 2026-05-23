@@ -5,6 +5,10 @@
   "keywords": ["typescript", "utilities", "types"],
   "license": "MIT",
   "author": "Theo Pelegrina",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theit0/typed-toolkit"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
